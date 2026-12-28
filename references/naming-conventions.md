@@ -10,7 +10,14 @@ database or search index.
 - Dates use `YYYY-MM-DD` format at the start when chronological ordering matters
 - Version suffixes use `-v1`, `-v2`, etc.
 - Status suffixes use `-draft`, `-final`, `-archived`
-- Keep names short but descriptive — aim for 3-5 words max
+- Keep names short but descriptive. Aim for 3-5 words max
+- Number files when they happen in order: `1-notes.md`, `2-draft.md`, `3-final.md`. The
+  highest number shows how far along the work is
+- Folders that start with an underscore are for upkeep: `_template/` is copied to start
+  something new, `_archive/` holds old files
+
+These rules are for new files. When a folder already has files, keep the names people know
+and search for unless the user asks to change them.
 
 ## By Content Type
 
@@ -39,6 +46,17 @@ output/             homepage-redesign-final/
 clients/acme/       acme-intake.md
                     acme-proposal-v1.md
                     acme-invoice-2026-03.md
+
+clients/henderson/  client.md
+                    quote-2026-03-03.md
+                    invoice-2026-03-31.md
+```
+
+### Recurring Reports
+```
+reports/2026-03-09/ 1-notes.md
+                    2-draft.md
+                    3-final.md
 ```
 
 ### Code and Engineering
